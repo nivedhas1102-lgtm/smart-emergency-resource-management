@@ -1,0 +1,4 @@
+# Copy this file to db.properties and update your MySQL credentials.
+db.url=jdbc:mysql://localhost:3306/smart_emergency?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD
